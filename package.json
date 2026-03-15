@@ -1,0 +1,12 @@
+{
+  "name": "browsermcp-extension",
+  "version": "1.0.0",
+  "description": "A Gemini CLI extension to interact with browsers using BrowserMCP.",
+  "keywords": [
+    "gemincli",
+    "extension",
+    "browsermcp"
+  ],
+  "author": "Darren (Dazbo) Lester",
+  "license": "MIT"
+}

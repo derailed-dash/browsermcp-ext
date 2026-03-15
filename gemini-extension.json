@@ -1,0 +1,13 @@
+{
+  "name": "browsermcp-extension",
+  "version": "1.0.0",
+  "mcpServers": {
+    "browsermcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@browsermcp/mcp@latest"
+      ]
+    }
+  }
+}
